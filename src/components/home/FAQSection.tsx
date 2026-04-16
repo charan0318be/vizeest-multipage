@@ -26,9 +26,9 @@ export function FAQSection() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <div className="text-center mb-12">
-            <p className="text-sm font-medium text-primary uppercase tracking-widest mb-3">FAQ</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-foreground">
-              Questions real fabricators <span className="text-gradient">will ask.</span>
+            <p className="inline-block px-5 py-2 rounded-full text-xs tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">FAQ</p>
+            <h2 className="text-4xl sm:text-4xl font-bold text-foreground mt-10">
+              Questions real fabricators will ask.
             </h2>
           </div>
         </ScrollReveal>

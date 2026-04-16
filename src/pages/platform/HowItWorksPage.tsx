@@ -9,6 +9,9 @@ import DrawingView from "@/components/visuals/DrawingView";
 import TakeoffTable from "@/components/visuals/TakeoffTable";
 import QuotePipeline from "@/components/visuals/QuotePipeline";
 import { ReactNode } from "react";
+import StepImageView from "@/components/visuals/StepImageView";
+import StepImageView2 from "@/components/visuals/StepImageView2";
+import StepImageView3 from "@/components/visuals/StepImageView3";
 
 interface StepData {
   num: string;
@@ -25,12 +28,7 @@ const steps: StepData[] = [
     content: "The process starts with the same drawing inputs your team already works with. There is no need to reinvent your estimating workflow just to adopt the platform.",
     detail: "VizeEst fits into the way steel estimators already work and prepares those drawings for deeper visual interpretation.",
     visual: (
-      <WorkflowPipeline steps={[
-        { label: "Upload", status: "done" },
-        { label: "Process", status: "active" },
-        { label: "Preview", status: "pending" },
-        { label: "Ready", status: "pending" },
-      ]} />
+      <StepImageView />
     ),
   },
   {
@@ -38,14 +36,14 @@ const steps: StepData[] = [
     title: "Interpret the structure visually.",
     content: "The platform helps turn flat drawings into a clearer structural view so estimators can understand what they are pricing with less mental reconstruction.",
     detail: "This is where the estimator starts gaining confidence because seeing the scope more clearly makes validation easier.",
-    visual: <SyncedViews />,
+    visual: <StepImageView2 />,
   },
   {
     num: "03",
     title: "Verify takeoffs and scope.",
     content: "Estimators and support teams can review quantities, structural interpretation, and scope coverage in a way that reduces manual errors and catches doubts earlier.",
     detail: "Instead of repeatedly second-guessing the drawing, the workflow helps the estimator move forward with stronger confidence.",
-    visual: <TakeoffTable />,
+    visual: <StepImageView3 />,
   },
   {
     num: "04",
@@ -62,8 +60,8 @@ const HowItWorksPage = () => (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <div className="max-w-3xl mb-16">
-            <p className="text-sm font-medium text-primary uppercase tracking-widest mb-3">Platform</p>
-            <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
+            <p className="inline-block px-5 py-2 rounded-full text-xs tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">Platform</p>
+            <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6 mt-5">
               How It Works
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
@@ -81,13 +79,13 @@ const HowItWorksPage = () => (
         </ScrollReveal>
 
         {/* Hero visual */}
-        <ScrollReveal delay={100}>
+        {/* <ScrollReveal delay={100}>
           <GlassCard tilt glow className="mb-20 p-2 sm:p-3">
             <div className="h-56 sm:h-72 rounded-xl overflow-hidden">
               <SyncedViews />
             </div>
           </GlassCard>
-        </ScrollReveal>
+        </ScrollReveal> */}
 
         {/* Steps */}
         <div className="space-y-8">

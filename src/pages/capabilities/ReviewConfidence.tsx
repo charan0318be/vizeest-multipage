@@ -19,7 +19,7 @@ const ReviewConfidence = () => (
           "Traceable adjustments with visual before/after comparisons",
           "Reduced dependency on single-estimator institutional knowledge",
         ],
-        visualComponent: <ScopeValidation />,
+        // visualComponent: <ScopeValidation />,
       },
       {
         label: "Quality Assurance",
@@ -30,14 +30,14 @@ const ReviewConfidence = () => (
           "Discrepancy flagging for focused reviewer attention",
           "Reduced review time with pre-validated takeoff packages",
         ],
-        visualComponent: (
-          <BeforeAfterView
-            beforeTitle="Manual Review"
-            afterTitle="Automated QA"
-            beforeItems={["Spot-check spreadsheets", "Time-pressured scanning", "Missed discrepancies"]}
-            afterItems={["Automated consistency checks", "Focused flag review", "Pre-validated packages"]}
-          />
-        ),
+        // visualComponent: (
+        //   <BeforeAfterView
+        //     beforeTitle="Manual Review"
+        //     afterTitle="Automated QA"
+        //     beforeItems={["Spot-check spreadsheets", "Time-pressured scanning", "Missed discrepancies"]}
+        //     afterItems={["Automated consistency checks", "Focused flag review", "Pre-validated packages"]}
+        //   />
+        // ),
       },
       {
         label: "Knowledge Transfer",
@@ -48,7 +48,7 @@ const ReviewConfidence = () => (
           "Reduced business risk from estimator turnover or retirement",
           "Consistent methodology across the entire estimating team",
         ],
-        visualComponent: <AuditTrail />,
+        // visualComponent: <AuditTrail />,
       },
     ]}
   />

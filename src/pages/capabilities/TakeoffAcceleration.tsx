@@ -2,6 +2,7 @@ import { SubpageLayout } from "@/components/SubpageLayout";
 import TakeoffTable from "@/components/visuals/TakeoffTable";
 import WorkflowPipeline from "@/components/visuals/WorkflowPipeline";
 import BeforeAfterView from "@/components/visuals/BeforeAfterView";
+import ExtraVideo from "@/components/visuals/ExtraVideo";
 
 const TakeoffAcceleration = () => (
   <SubpageLayout
@@ -19,25 +20,25 @@ const TakeoffAcceleration = () => (
           "Categorized output by member type, size, grade, and length",
           "Estimator-editable quantity tables for final adjustment",
         ],
-        visualComponent: (
-          <WorkflowPipeline steps={[
-            { label: "Detect", status: "done" },
-            { label: "Catalog", status: "done" },
-            { label: "Review", status: "active" },
-            { label: "Finalize", status: "pending" },
-          ]} />
-        ),
+        // visualComponent: (
+        //   <WorkflowPipeline steps={[
+        //     { label: "Detect", status: "done" },
+        //     { label: "Catalog", status: "done" },
+        //     { label: "Review", status: "active" },
+        //     { label: "Finalize", status: "pending" },
+        //   ]} />
+        // ),
       },
       {
         label: "Technical Workflow",
         heading: "From drawing sheet to organized BOM in minutes.",
         content: "VizeEst's takeoff engine processes uploaded structural drawings through its AIIR Fusion pipeline — identifying W-shapes, HSS sections, channels, angles, and plate callouts. Each detected member is mapped to its drawing location, tagged with extracted dimensions, and organized into a preliminary bill of materials (BOM). The estimator reviews, adjusts, and finalizes — cutting hours of manual counting down to minutes of informed validation.",
-        bullets: [
-          "Multi-sheet drawing correlation for complete scope coverage",
-          "Preliminary BOM generation with member mapping",
-          "Support for imperial and metric steel section databases",
-        ],
-        visualComponent: <TakeoffTable compact />,
+        // bullets: [
+        //   "Multi-sheet drawing correlation for complete scope coverage",
+        //   "Preliminary BOM generation with member mapping",
+        //   "Support for imperial and metric steel section databases",
+        // ],
+        visualComponent: <ExtraVideo  />,
       },
       {
         label: "Productivity Impact",
@@ -48,14 +49,7 @@ const TakeoffAcceleration = () => (
           "Preserve senior estimator bandwidth for complex scope decisions",
           "Reduce overtime and estimator fatigue during peak bid seasons",
         ],
-        visualComponent: (
-          <BeforeAfterView
-            beforeTitle="Manual Process"
-            afterTitle="With VizeEst"
-            beforeItems={["3 bids per week", "8+ hours per takeoff", "Estimator burnout"]}
-            afterItems={["8 bids per week", "2 hours per takeoff", "Sustainable workload"]}
-          />
-        ),
+        visualComponent:null
       },
     ]}
   />

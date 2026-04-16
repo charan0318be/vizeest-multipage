@@ -19,7 +19,7 @@ const QuoteReadiness = () => (
           "Automated consistency checks between takeoff and pricing",
           "Clearer handoff from estimating to project management",
         ],
-        visualComponent: <TakeoffTable />,
+        // visualComponent: <TakeoffTable />,
       },
       {
         label: "Bid Preparation",
@@ -30,7 +30,7 @@ const QuoteReadiness = () => (
           "Living connection between quantities and drawing source",
           "Reduced re-work when addenda modify structural scope",
         ],
-        visualComponent: <QuotePipeline />,
+        // visualComponent: <QuotePipeline />,
       },
       {
         label: "Internal Review",
@@ -41,7 +41,7 @@ const QuoteReadiness = () => (
           "Key assumption documentation with drawing references",
           "Faster approval cycles with evidence-based review packages",
         ],
-        visualComponent: <AuditTrail />,
+        // visualComponent: <AuditTrail />,
       },
     ]}
   />

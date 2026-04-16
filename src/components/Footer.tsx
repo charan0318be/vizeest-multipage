@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logoImg from "@/assets/logo.png";
+import logoImg from "@/assets/Header logo.png";
 
 const footerLinks = {
   Product: [
@@ -13,15 +13,19 @@ const footerLinks = {
     { label: "Quote Readiness", to: "/capabilities/quote-readiness" },
     { label: "Review Confidence", to: "/capabilities/review-confidence" },
   ],
-  Solutions: [
-    { label: "For Steel Fabricators", to: "/who-its-for/fabricators" },
-    { label: "For Detailers", to: "/who-its-for/detailers" },
-    { label: "For Estimators", to: "/who-its-for/estimators" },
-  ],
+  // Solutions: [
+  //   { label: "For Steel Fabricators", to: "/who-its-for/fabricators" },
+  //   { label: "For Detailers", to: "/who-its-for/detailers" },
+  //   { label: "For Estimators", to: "/who-its-for/estimators" },
+  // ],
   Company: [
     { label: "About", to: "/company/about" },
     { label: "News", to: "/company/news" },
     { label: "Blogs", to: "/company/blogs" },
+  ],
+  Address: [
+    { label: "NY, New York City - 136 Madison Avenue,136 Madison Avenue,5th & 6th Floors,New York, NY 10016" },
+   
   ],
 };
 
@@ -40,25 +44,31 @@ export function Footer() {
             <p className="text-sm font-medium text-foreground mb-2">
               The world's first Unified Estimator Support platform for steel fabricators
             </p>
-            <p className="text-sm text-muted-foreground leading-relaxed">
+            {/* <p className="text-sm text-muted-foreground leading-relaxed">
               VizeEst brings drawings, 3D, and takeoff data together in one live workflow so estimators can review, audit, and finalize with more speed and confidence.
-            </p>
+            </p> */}
           </div>
 
           {Object.entries(footerLinks).map(([title, links]) => (
             <div key={title}>
               <h4 className="text-sm font-semibold text-foreground mb-4">{title}</h4>
               <ul className="space-y-3">
-                {links.map((link) => (
-                  <li key={link.label}>
-                    <Link
-                      to={link.to}
-                      className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full"
-                    >
-                      {link.label}
-                    </Link>
-                  </li>
-                ))}
+                                        {links.map((link) => (
+                            <li key={link.label}>
+                              {link.to ? (
+                                <Link
+                                  to={link.to}
+                                  className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full"
+                                >
+                                  {link.label}
+                                </Link>
+                              ) : (
+                                <span className="text-sm text-muted-foreground">
+                                  {link.label}
+                                </span>
+                              )}
+                            </li>
+                          ))}
               </ul>
             </div>
           ))}

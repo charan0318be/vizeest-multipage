@@ -50,8 +50,8 @@ export function SubpageLayout({
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <ScrollReveal>
-                <p className="text-sm font-medium text-primary uppercase tracking-widest mb-4">{category}</p>
-                <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6 leading-tight">
+                <p className="inline-block px-5 py-2 rounded-full text-sm tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">{category}</p>
+                <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6 mt-5 leading-tight">
                   {title}
                 </h1>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-8">
@@ -100,45 +100,56 @@ export function SubpageLayout({
             <div className="space-y-24">
               {sections.map((section, i) => (
                 <ScrollReveal key={i} delay={i * 80}>
-                  <div className="grid lg:grid-cols-2 gap-12 items-center">
-                    <div className={i % 2 === 1 ? "lg:order-2" : ""}>
+               <div
+                              className={`grid gap-12 items-center ${
+                                section.visualComponent ? "lg:grid-cols-2" : "lg:grid-cols-1"
+                              }`}
+                            >
+                                        <div
+                        className={`${
+                          section.visualComponent
+                            ? i % 2 === 1
+                              ? "lg:order-2"
+                              : ""
+                            : "max-w-4xl mx-auto text-center"
+                        }`}
+                      >
                       {section.label && (
-                        <p className="text-xs font-semibold text-primary uppercase tracking-widest mb-3">{section.label}</p>
+                        <p className="inline-block px-5 py-2 rounded-full text-sm tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">{section.label}</p>
                       )}
-                      <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4">{section.heading}</h2>
+                      <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4 mt-5">{section.heading}</h2>
                       <p className="text-muted-foreground leading-relaxed mb-6">{section.content}</p>
                       {section.bullets && section.bullets.length > 0 && (
-                        <ul className="space-y-3">
-                          {section.bullets.map((b) => (
-                            <li key={b} className="flex items-start gap-3">
-                              <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                              <span className="text-muted-foreground text-sm">{b}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
+  <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10 max-w-5xl mx-auto">
+    {section.bullets.map((b) => (
+      <div
+        key={b}
+        className="group flex flex-col items-center text-center gap-4 px-6 py-6 glass rounded-xl 
+        hover:glow-md transition-all duration-300 cursor-default 
+        hover:border-primary/30 border border-transparent"
+      >
+        <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center 
+        group-hover:bg-primary/20 transition-colors duration-300">
+          <CheckCircle className="w-6 h-6 text-primary" />
+        </div>
+
+        <span className="text-sm text-muted-foreground group-hover:text-foreground transition-colors">
+          {b}
+        </span>
+      </div>
+    ))}
+  </div>
+)}
                     </div>
-                    <div className={i % 2 === 1 ? "lg:order-1" : ""}>
-                      {section.visualComponent ? (
-                        <GlassCard tilt glow className="p-2 overflow-hidden">
-                          <div className="h-56 sm:h-64 rounded-xl overflow-hidden">
-                            {section.visualComponent}
-                          </div>
-                        </GlassCard>
-                      ) : (
-                        <GlassCard tilt glow className="h-56 sm:h-64 flex items-center justify-center relative overflow-hidden">
-                          <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5 rounded-xl" />
-                          <div className="text-center px-4 relative z-10">
-                            <p className="text-xs uppercase tracking-widest text-muted-foreground mb-2">
-                              {section.visualCaption || "Visual Placeholder"}
-                            </p>
-                            <p className="text-sm text-muted-foreground/70">
-                              {section.visualDesc || "Product visual coming soon"}
-                            </p>
-                          </div>
-                        </GlassCard>
-                      )}
+                    {section.visualComponent && (
+                <div className={i % 2 === 1 ? "lg:order-1" : ""}>
+                  <GlassCard tilt glow className="p-2 overflow-hidden">
+                    <div className="h-56 sm:h-64 rounded-xl overflow-hidden">
+                      {section.visualComponent}
                     </div>
+                  </GlassCard>
+                </div>
+              )}
                   </div>
                 </ScrollReveal>
               ))}

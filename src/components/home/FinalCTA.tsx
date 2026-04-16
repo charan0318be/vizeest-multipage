@@ -12,8 +12,8 @@ export function FinalCTA() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
         <ScrollReveal>
-          <p className="text-sm font-medium text-primary uppercase tracking-widest mb-4">Learn More</p>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
+          <p className="inline-block px-5 py-2 rounded-full text-sm tracking-widest font-medium border border-[#2c4a57]  text-[#9adbea]">Learn More</p>
+          <h2 className="text-3xl sm:text-5xl lg:text-5xl font-bold text-foreground mb-6 mt-10">
             Ready to Transform Your{" "}
             <span className="text-gradient">Estimating Process</span>?
           </h2>

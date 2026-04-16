@@ -2,7 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useRef, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import logoImg from "@/assets/logo.png";
+import logoImg from "@/assets/Header logo.png";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { ArrowRight } from "lucide-react";
 

@@ -36,14 +36,14 @@ export function HeroSection() {
             </ScrollReveal>
 
             <ScrollReveal delay={100}>
-              <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-bold text-foreground leading-[1.08] tracking-tight mb-6">
-                Faster takeoffs aren't enough. You need accuracy you can trust — with the{" "}
+              <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-sm text-foreground leading-[1.08] tracking-tight mb-6">
+                Faster takeoffs aren't enough. You need accuracy you can trust with the{" "}
                 <span className="text-gradient">estimator still in charge.</span>
               </h1>
             </ScrollReveal>
 
             <ScrollReveal delay={200}>
-              <p className="text-lg text-muted-foreground max-w-2xl mt-4 mb-10 leading-relaxed">
+              <p className="text-lg text-muted-foreground max-w-2xl text-justify mt-4 mb-10 leading-relaxed">
                 VizeEst is an estimator sidekick built to help fabricators move faster with better accuracy. It gives estimators a clearer way to verify what they are seeing, reduce manual errors, and work with more confidence at every stage. Whether it is a new estimator or a senior one, the platform is there to support judgment, not take it away.
               </p>
             </ScrollReveal>
@@ -73,19 +73,31 @@ export function HeroSection() {
           </ScrollReveal>
         </div>
 
-        {/* Badge strip */}
-        <ScrollReveal delay={500}>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mt-14">
-            {badges.map((badge) => (
-              <div key={badge.label} className="group flex flex-col items-center gap-2.5 px-4 py-4 glass rounded-xl text-center hover:glow-sm transition-all duration-300 cursor-default hover:border-primary/30 border border-transparent">
-                <div className="w-9 h-9 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors duration-300">
-                  <badge.icon className="w-4 h-4 text-primary" />
-                </div>
-                <span className="text-xs text-muted-foreground group-hover:text-foreground transition-colors duration-300 leading-tight">{badge.label}</span>
-              </div>
-            ))}
+   <ScrollReveal delay={500}>
+  <div className="overflow-hidden mt-14">
+    <div className="flex gap-6 animate-scroll">
+      
+      {[...badges, ...badges].map((badge, index) => (
+        <div
+          key={index}
+          className="group min-w-[200px] flex flex-col items-center gap-4 px-8 py-6 glass rounded-xl text-center 
+          hover:glow-md transition-all duration-300 cursor-default 
+          hover:border-primary/30 border border-transparent"
+        >
+          <div className="w-16 h-16 rounded-lg bg-primary/10 flex items-center justify-center 
+          group-hover:bg-primary/20 transition-colors duration-300">
+            <badge.icon className="w-7 h-7 text-primary" />
           </div>
-        </ScrollReveal>
+
+          <span className="text-sm text-muted-foreground group-hover:text-foreground transition-colors duration-300">
+            {badge.label}
+          </span>
+        </div>
+      ))}
+
+    </div>
+  </div>
+</ScrollReveal>
       </div>
     </section>
   );

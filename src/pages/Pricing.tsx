@@ -184,8 +184,8 @@ const Pricing = () => (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <div className="text-center mb-16">
-            <p className="text-sm font-medium text-primary uppercase tracking-widest mb-3">Pricing</p>
-            <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
+            <p className="inline-block px-5 py-2 rounded-full text-xs tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">Pricing</p>
+            <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6 mt-10">
               Start with the plan that fits your <span className="text-gradient">estimating workflow.</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">

@@ -9,7 +9,7 @@ const Fabricators = () => (
     title="For Steel Fabricators"
     subtitle="Give your fabrication shop a takeoff process that improves estimating confidence without removing human judgment. VizeEst is purpose-built for structural steel fabricators who want faster bid turnaround, stronger accuracy, and scalable estimating capacity — without replacing the people who own the numbers."
     badges={["Steel fabrication focused", "Scalable estimating", "Bid volume growth"]}
-    heroVisual={<DashboardMock variant="fabricator" />}
+    // heroVisual={<DashboardMock variant="fabricator" />}
     sections={[
       {
         label: "Business Impact",
@@ -20,7 +20,7 @@ const Fabricators = () => (
           "Improves internal trust between estimators, PMs, and ownership",
           "Helps scale bid confidence beyond a few senior estimators",
         ],
-        visualComponent: <TakeoffTable />,
+        // visualComponent: <TakeoffTable />,
       },
       {
         label: "Competitive Advantage",
@@ -31,14 +31,14 @@ const Fabricators = () => (
           "Reduce cost of estimating per bid with automated takeoff support",
           "Protect margins by catching scope gaps before they become change orders",
         ],
-        visualComponent: (
-          <BeforeAfterView
-            beforeTitle="Without VizeEst"
-            afterTitle="With VizeEst"
-            beforeItems={["3 bids/week capacity", "Margin erosion from scope gaps", "Senior estimator bottleneck"]}
-            afterItems={["8+ bids/week capacity", "Margin protection via verification", "Scalable estimating team"]}
-          />
-        ),
+        // visualComponent: (
+        //   <BeforeAfterView
+        //     beforeTitle="Without VizeEst"
+        //     afterTitle="With VizeEst"
+        //     beforeItems={["3 bids/week capacity", "Margin erosion from scope gaps", "Senior estimator bottleneck"]}
+        //     afterItems={["8+ bids/week capacity", "Margin protection via verification", "Scalable estimating team"]}
+        //   />
+        // ),
       },
       {
         label: "Workforce Resilience",
@@ -49,7 +49,7 @@ const Fabricators = () => (
           "Preserve institutional estimating knowledge in reviewable formats",
           "Reduce overtime burden on senior estimators during peak bid periods",
         ],
-        visualComponent: <DashboardMock variant="fabricator" />,
+        // visualComponent: <DashboardMock variant="fabricator" />,
       },
     ]}
   />

@@ -9,7 +9,7 @@ const Detailers = () => (
     title="For Detailers"
     subtitle="Support detailers who contribute to estimation with stronger visual clarity and coordination. VizeEst helps detailers interpret structural scope more accurately, reduce manual marking errors, and stay better aligned with estimators throughout the takeoff and validation process."
     badges={["Detailer-estimator alignment", "Visual scope clarity", "Reduced marking errors"]}
-    heroVisual={<DashboardMock variant="detailer" />}
+    // heroVisual={<DashboardMock variant="detailer" />}
     sections={[
       {
         label: "Support Value",
@@ -20,7 +20,7 @@ const Detailers = () => (
           "Better coordination with estimators on member identification",
           "Stronger scope understanding across plan and detail sheets",
         ],
-        visualComponent: <SyncedViews />,
+        // visualComponent: <SyncedViews />,
       },
       {
         label: "Technical Precision",
@@ -31,7 +31,7 @@ const Detailers = () => (
           "Automated cross-referencing of connection types and member sizes",
           "Earlier identification of drawing ambiguities that affect scope",
         ],
-        visualComponent: <ScopeValidation />,
+        // visualComponent: <ScopeValidation />,
       },
       {
         label: "Workflow Integration",
@@ -42,7 +42,7 @@ const Detailers = () => (
           "Annotation tools for flagging scope concerns and assumptions",
           "Unified reference model that eliminates interpretation disagreements",
         ],
-        visualComponent: <DashboardMock variant="detailer" />,
+        // visualComponent: <DashboardMock variant="detailer" />,
       },
     ]}
   />

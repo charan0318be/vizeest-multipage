@@ -10,7 +10,7 @@ const AIIRFusion = () => (
     title="AIIR Fusion Power"
     subtitle="The intelligent technology layer behind VizeEst. AIIR Fusion Power combines AI-driven drawing interpretation, structural intelligence, and visual reconstruction into a unified engine purpose-built for steel estimating — not generic document processing, but domain-specific structural understanding."
     badges={["AI-powered interpretation", "Structural intelligence", "Domain-specific processing"]}
-    heroVisual={<WorkflowPipeline />}
+    // heroVisual={<WorkflowPipeline />}
     sections={[
       {
         label: "Core Principle",
@@ -21,7 +21,7 @@ const AIIRFusion = () => (
           "NLP-based callout and schedule interpretation",
           "Structural engineering logic for member classification and validation",
         ],
-        visualComponent: <SyncedViews />,
+        // visualComponent: <SyncedViews />,
       },
       {
         label: "How It Works",
@@ -32,12 +32,12 @@ const AIIRFusion = () => (
           "Drawing type classification: plans, elevations, details, schedules",
           "Compounding accuracy through sequential verification stages",
         ],
-        visualComponent: <WorkflowPipeline steps={[
-          { label: "Classify", status: "done" },
-          { label: "Detect", status: "done" },
-          { label: "Extract", status: "active" },
-          { label: "Model", status: "pending" },
-        ]} />,
+        // visualComponent: <WorkflowPipeline steps={[
+        //   { label: "Classify", status: "done" },
+        //   { label: "Detect", status: "done" },
+        //   { label: "Extract", status: "active" },
+        //   { label: "Model", status: "pending" },
+        // ]} />,
       },
       {
         label: "Domain Specificity",
@@ -48,7 +48,7 @@ const AIIRFusion = () => (
           "Understands connection types: shear, moment, braced frame, base plate",
           "Calibrated for real fabrication shop drawing formats and standards",
         ],
-        visualComponent: <DrawingView />,
+        // visualComponent: <DrawingView />,
       },
       {
         label: "Why It Matters",
@@ -59,7 +59,7 @@ const AIIRFusion = () => (
           "Full traceability from extracted quantity back to source drawing",
           "Continuous improvement through feedback loop integration",
         ],
-        visualComponent: <AuditTrail />,
+        // visualComponent: <AuditTrail />,
       },
     ]}
   />

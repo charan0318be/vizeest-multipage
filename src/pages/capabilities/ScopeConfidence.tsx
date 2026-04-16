@@ -19,24 +19,24 @@ const ScopeConfidence = () => (
           "Automated flagging of potential scope gaps and ambiguities",
           "Visual comparison between extracted scope and drawing intent",
         ],
-        visualComponent: (
-          <WorkflowPipeline steps={[
-            { label: "Extract", status: "done" },
-            { label: "Validate", status: "done" },
-            { label: "Flag", status: "active" },
-            { label: "Resolve", status: "pending" },
-          ]} />
-        ),
+        // visualComponent: (
+        //   <WorkflowPipeline steps={[
+        //     { label: "Extract", status: "done" },
+        //     { label: "Validate", status: "done" },
+        //     { label: "Flag", status: "active" },
+        //     { label: "Resolve", status: "pending" },
+        //   ]} />
+        // ),
       },
       {
         label: "Risk Reduction",
         heading: "Reduce bid risk with systematic scope validation.",
         content: "In competitive steel fabrication bidding, scope errors cut both ways — miss something and you absorb the cost; include too much and you lose the bid. VizeEst helps estimators find the accurate middle ground by providing structured validation checkpoints throughout the takeoff process, ensuring every member and connection is accounted for before pricing begins.",
-        bullets: [
-          "Structured validation checkpoints at each takeoff stage",
-          "Reduced exposure to costly scope omissions and overages",
-          "Audit-ready scope documentation for internal review",
-        ],
+        // bullets: [
+        //   "Structured validation checkpoints at each takeoff stage",
+        //   "Reduced exposure to costly scope omissions and overages",
+        //   "Audit-ready scope documentation for internal review",
+        // ],
         visualComponent: <ScopeValidation />,
       },
       {
@@ -48,14 +48,7 @@ const ScopeConfidence = () => (
           "Reduced internal back-and-forth during bid preparation",
           "Clearer documentation trail for post-bid scope discussions",
         ],
-        visualComponent: (
-          <BeforeAfterView
-            beforeTitle="Siloed Reviews"
-            afterTitle="Shared Scope View"
-            beforeItems={["Email-based scope discussions", "Misaligned assumptions", "Post-bid surprises"]}
-            afterItems={["Visual scope consensus", "Aligned team review", "Pre-bid confidence"]}
-          />
-        ),
+        visualComponent: null
       },
     ]}
   />

@@ -9,7 +9,7 @@ const Estimators = () => (
     title="For Estimators"
     subtitle="Give estimators a clearer workflow with less second-guessing and stronger control. VizeEst is built to strengthen estimator performance, not replace estimator judgment. It acts as an estimator sidekick — handling the repetitive visual interpretation work so you can focus on the decisions that actually require experience."
     badges={["Estimator sidekick", "Visual-first workflow", "Judgment stays yours"]}
-    heroVisual={<DashboardMock variant="estimator" />}
+    // heroVisual={<DashboardMock variant="estimator" />}
     sections={[
       {
         label: "Estimator Value",
@@ -20,7 +20,7 @@ const Estimators = () => (
           "Visual verification at every stage of the takeoff process",
           "Override and adjust any automated output before finalizing",
         ],
-        visualComponent: <TakeoffTable />,
+        // visualComponent: <TakeoffTable />,
       },
       {
         label: "Daily Workflow",
@@ -31,7 +31,7 @@ const Estimators = () => (
           "Multi-sheet cross-referencing handled by the platform",
           "More time for connection analysis and pricing strategy",
         ],
-        visualComponent: <DashboardMock variant="estimator" />,
+        // visualComponent: <DashboardMock variant="estimator" />,
       },
       {
         label: "Career Growth",
@@ -42,7 +42,7 @@ const Estimators = () => (
           "Easier bid defense with drawing-referenced quantity breakdowns",
           "Transferable knowledge that supports team mentorship",
         ],
-        visualComponent: <AuditTrail />,
+        // visualComponent: <AuditTrail />,
       },
     ]}
   />

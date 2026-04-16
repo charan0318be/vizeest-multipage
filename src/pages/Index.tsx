@@ -19,7 +19,7 @@ const Index = () => {
       <HowItWorks />
       <WhoItHelps />
       <PricingTeaser />
-      <FAQSection />
+      {/* <FAQSection /> */}
       <FinalCTA />
     </PageLayout>
   );

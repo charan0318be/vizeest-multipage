@@ -10,18 +10,18 @@ export function PricingTeaser() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
         <ScrollReveal>
-          <p className="text-sm font-medium text-primary uppercase tracking-widest mb-3">Pricing</p>
-          <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
-            Start with adoption. <span className="text-gradient">Scale with usage.</span>
+          <p className="inline-block px-5 py-2 rounded-full text-sm tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">Pricing</p>
+          <h2 className="text-3xl sm:text-5xl font-bold text-foreground mb-6 mt-10">
+            Start with adoption. <span className="text-gradient"></span>
           </h2>
         </ScrollReveal>
 
-        <ScrollReveal delay={100}>
+        {/* <ScrollReveal delay={100}>
           <div className="flex flex-col sm:flex-row justify-center gap-6 mb-10">
             <p className="text-muted-foreground">Pro for teams getting started.</p>
             <p className="text-muted-foreground">Enterprise for larger rollout.</p>
           </div>
-        </ScrollReveal>
+        </ScrollReveal> */}
 
         <ScrollReveal delay={200}>
           <div className="flex flex-wrap justify-center gap-4">
