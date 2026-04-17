@@ -199,15 +199,15 @@ const Pricing = () => (
           {plans.map((plan, i) => (
             <ScrollReveal key={plan.name} delay={i * 100}>
               <GlassCard
-                glow={plan.highlighted}
-                tilt
-                className={`h-full flex flex-col ${plan.highlighted ? "ring-1 ring-primary/50 glow-sm" : ""}`}
-              >
-                {plan.highlighted && (
-                  <div className="bg-gradient-primary text-primary-foreground text-xs font-bold px-3 py-1 rounded-full w-fit mb-4">
-                    Most Popular
-                  </div>
-                )}
+                    glow={plan.highlighted}
+                    tilt
+                    className={`relative h-full flex flex-col ${plan.highlighted ? "ring-1 ring-primary/50 glow-sm" : ""}`}
+                  >
+                                  {plan.highlighted && (
+                    <div className="absolute top-4 right-4 bg-gradient-primary text-primary-foreground text-xs font-bold px-3 py-1 rounded-full">
+                      Most Popular
+                    </div>
+                  )}
                 <p className="text-xs font-medium text-primary uppercase tracking-widest mb-2">{plan.label}</p>
                 <div className="mb-2">
                   {plan.originalPrice && (

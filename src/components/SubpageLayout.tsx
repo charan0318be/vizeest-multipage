@@ -11,7 +11,7 @@ interface Section {
   label?: string;
   heading: string;
   content: string;
-  bullets?: string[];
+  bullets?: { text: string; icon?: LucideIcon }[];
   visualCaption?: string;
   visualDesc?: string;
   visualComponent?: ReactNode;
@@ -50,7 +50,7 @@ export function SubpageLayout({
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <ScrollReveal>
-                <p className="inline-block px-5 py-2 rounded-full text-sm tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">{category}</p>
+                {/* <p className="inline-block px-5 py-2 rounded-full text-sm tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">{category}</p> */}
                 <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6 mt-5 leading-tight">
                   {title}
                 </h1>
@@ -121,23 +121,27 @@ export function SubpageLayout({
                       <p className="text-muted-foreground leading-relaxed mb-6">{section.content}</p>
                       {section.bullets && section.bullets.length > 0 && (
   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10 max-w-5xl mx-auto">
-    {section.bullets.map((b) => (
-      <div
-        key={b}
-        className="group flex flex-col items-center text-center gap-4 px-6 py-6 glass rounded-xl 
-        hover:glow-md transition-all duration-300 cursor-default 
-        hover:border-primary/30 border border-transparent"
-      >
-        <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center 
-        group-hover:bg-primary/20 transition-colors duration-300">
-          <CheckCircle className="w-6 h-6 text-primary" />
-        </div>
+    {section.bullets.map((b) => {
+  const Icon = b.icon || CheckCircle;
 
-        <span className="text-sm text-muted-foreground group-hover:text-foreground transition-colors">
-          {b}
-        </span>
+  return (
+    <div
+      key={b.text}
+      className="group flex flex-col items-center text-center gap-4 px-6 py-6 glass rounded-xl 
+      hover:glow-md transition-all duration-300 cursor-default 
+      hover:border-primary/30 border border-transparent"
+    >
+      <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center 
+      group-hover:bg-primary/20 transition-colors duration-300">
+        <Icon className="w-6 h-6 text-primary" />
       </div>
-    ))}
+
+      <span className="text-sm text-muted-foreground group-hover:text-foreground transition-colors">
+        {b.text}
+      </span>
+    </div>
+  );
+})}
   </div>
 )}
                     </div>

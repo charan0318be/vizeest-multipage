@@ -24,9 +24,16 @@ const footerLinks = {
     { label: "Blogs", to: "/company/blogs" },
   ],
   Address: [
-    { label: "NY, New York City - 136 Madison Avenue,136 Madison Avenue,5th & 6th Floors,New York, NY 10016" },
-   
-  ],
+  {
+    label:
+      "136 Madison Avenue, 5th & 6th Floors, New York, New York, 10016, United States of America",
+  },
+  {
+    label: "Email",
+    value: "contact@vizeest.com",
+    isEmail: true,
+  },
+],
 };
 
 export function Footer() {
@@ -41,7 +48,7 @@ export function Footer() {
             <Link to="/" className="flex items-center gap-2 mb-4">
               <img src={logoImg} alt="VizeEst" className="h-7" />
             </Link>
-            <p className="text-sm font-medium text-foreground mb-2">
+            <p className="text-xs font-medium text-foreground mb-2">
               The world's first Unified Estimator Support platform for steel fabricators
             </p>
             {/* <p className="text-sm text-muted-foreground leading-relaxed">
@@ -63,8 +70,22 @@ export function Footer() {
                                   {link.label}
                                 </Link>
                               ) : (
-                                <span className="text-sm text-muted-foreground">
-                                  {link.label}
+                               <span className="text-sm text-muted-foreground">
+                                  {link.isEmail ? (
+                                    <>
+                                      <span className="font-medium text-foreground">
+                                        {link.label} :{" "}
+                                      </span>
+                                      <a
+                                        href={`mailto:${link.value}`}
+                                        className="text-primary hover:underline"
+                                      >
+                                        {link.value}
+                                      </a>
+                                    </>
+                                  ) : (
+                                    link.label
+                                  )}
                                 </span>
                               )}
                             </li>

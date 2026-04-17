@@ -15,11 +15,11 @@ const ScopeValidation = ({ className = "" }: { className?: string }) => (
     />
 
     {/* OPTIONAL LABEL */}
-    <div className="absolute top-2 left-2 px-2 py-1 rounded bg-primary/10 border border-primary/20 backdrop-blur-sm">
+    {/* <div className="absolute top-2 left-2 px-2 py-1 rounded bg-primary/10 border border-primary/20 backdrop-blur-sm">
       <span className="text-[10px] font-mono text-primary">
         SCOPE CHECK
       </span>
-    </div>
+    </div> */}
 
   </div>
 );

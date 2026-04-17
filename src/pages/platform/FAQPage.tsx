@@ -40,7 +40,7 @@ const faqs = [
     answer: "ROI is driven by three factors: reduced estimating time per bid (enabling more bid pursuits), improved accuracy (reducing change order exposure on won projects), and workforce leverage (enabling junior estimators to be productive faster). Most fabrication shops see measurable impact within the first month of active use, particularly shops bidding 5+ projects per month.",
   },
   {
-    question: "How accurate is VizeEst’s AI takeoff?",
+    question: "How accurate is VizeEst’s AIIR takeoff?",
     answer: "VizeEst uses AI trained specifically on structural steel drawings to detect members with high accuracy. Every detected element includes a confidence score, and your team reviews and approves before finalizing ensuring full control over every takeoff.",
   },
   {
@@ -75,7 +75,7 @@ const FAQPage = () => (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <div className="mb-12">
-            <p className="text-sm font-medium text-primary uppercase tracking-widest mb-3">Platform</p>
+            {/* <p className="text-sm font-medium text-primary uppercase tracking-widest mb-3">Platform</p> */}
             <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6">
               Frequently Asked Questions
             </h1>

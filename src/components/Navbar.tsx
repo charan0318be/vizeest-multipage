@@ -32,7 +32,7 @@ const navItems: NavItem[] = [
     label: "Who It's For",
     children: [
       { label: "For Steel Fabricators", to: "/who-its-for/fabricators" },
-      { label: "For Detailers", to: "/who-its-for/detailers" },
+      // { label: "For Detailers", to: "/who-its-for/detailers" },
       { label: "For Estimators", to: "/who-its-for/estimators" },
     ],
   },
@@ -55,6 +55,10 @@ const navItems: NavItem[] = [
   {
     label: "Pricing",
     to: "/pricing",
+  },
+  {
+    label: "Contact Us",
+    to: "/contact",
   },
 ];
 

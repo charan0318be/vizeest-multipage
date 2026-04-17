@@ -34,6 +34,8 @@ import Pricing from "./pages/Pricing.tsx";
 import Privacy from "./pages/Privacy.tsx";
 import Terms from "./pages/Terms.tsx";
 
+import  Contact from "./pages/Contact";
+
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -54,7 +56,7 @@ const App = () => (
 
           {/* Who It's For */}
           <Route path="/who-its-for/fabricators" element={<Fabricators />} />
-          <Route path="/who-its-for/detailers" element={<Detailers />} />
+          {/* <Route path="/who-its-for/detailers" element={<Detailers />} /> */}
           <Route path="/who-its-for/estimators" element={<Estimators />} />
 
           {/* Platform */}
@@ -72,6 +74,8 @@ const App = () => (
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/terms" element={<Terms />} />
+
+           <Route path="/contact" element={<Contact />} />
 
           <Route path="*" element={<NotFound />} />
         </Routes>

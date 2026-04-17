@@ -1,19 +1,22 @@
 import { ScrollReveal } from "@/components/ScrollReveal";
 
 const badges = [
-  { src: "/4c7b9300c5ada59fc85461fc09f30d92.png", alt: "SOC 2" },
-  { src: "/vqyjya3xY0hL0MoAg6szHVTNTUG1651468603701_200x200.png", alt: "ISO 27001" },
-  { src: "/images.png", alt: "GDPR" },
-  { src: "/sfab_logo.png", alt: "Steel Workflow" },
-  { src: "/PalmverSteelSuppliesLogo.png", alt: "Fast Bidding" },
+  { src: "/ChatGPT Image Apr 17, 2026, 06_42_48 PM 1.png", alt: "SOC 2" },
+  { src: "/sfab_logo.png", alt: "ISO 27001" },
+  { src: "/Group 6.png", alt: "GDPR" },
+  { src: "/Group 7.png", alt: "Steel Workflow" },
+  { src: "/PalmverSteelSuppliesLogo 1.png", alt: "Fast Bidding" },
 ];
 
 export function TrustBar() {
   return (
     <section className="py-10 border-y border-border/30 relative">
-      
-      {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-r from-primary/[0.02] via-transparent to-secondary/[0.02] pointer-events-none" />
+       <div className="flex justify-center mb-6">
+                    <p className="px-5 py-2 rounded-full text-sm tracking-widest font-medium border border-[#2c4a57] text-[#9adbea]">
+                      Our Clients
+                    </p>
+                  </div>
+      <div className="absolute mt-10 inset-0 bg-gradient-to-r from-primary/[0.02] via-transparent to-secondary/[0.02] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         
@@ -27,8 +30,8 @@ export function TrustBar() {
                       <img
                         src={badge.src}
                         alt={badge.alt}
-                        className="h-14 md:h-16 w-auto object-contain 
-                        grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition duration-300"
+                        className="h-10 md:h-10 w-auto object-contain 
+                        "
                       />
 
                     </div>

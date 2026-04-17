@@ -8,6 +8,7 @@ import { WhoItHelps } from "@/components/home/WhoItHelps";
 import { PricingTeaser } from "@/components/home/PricingTeaser";
 import { FAQSection } from "@/components/home/FAQSection";
 import { FinalCTA } from "@/components/home/FinalCTA";
+import FeatureTable from "@/components/home/FeatureTable";
 
 const Index = () => {
   return (
@@ -16,8 +17,9 @@ const Index = () => {
       <TrustBar />
       <WhyItMatters />
       <FeatureGrid />
+      <FeatureTable />
       <HowItWorks />
-      <WhoItHelps />
+      {/* <WhoItHelps /> */}
       <PricingTeaser />
       {/* <FAQSection /> */}
       <FinalCTA />

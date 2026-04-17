@@ -19,12 +19,12 @@ export function FinalCTA() {
           </h2>
         </ScrollReveal>
 
-        <ScrollReveal delay={100}>
+        {/* <ScrollReveal delay={100}>
           <p className="text-lg text-muted-foreground max-w-xl mx-auto mb-10">
             Join hundreds of construction professionals who've already switched to
             AI-powered estimating. Explore the platform and see how it works.
           </p>
-        </ScrollReveal>
+        </ScrollReveal> */}
 
         <ScrollReveal delay={200}>
           <div className="flex flex-wrap justify-center gap-4">

@@ -143,6 +143,8 @@
 // );
 
 // export default About;
+
+
 import { PageLayout } from "@/components/PageLayout";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { GlassCard } from "@/components/GlassCard";
@@ -182,19 +184,19 @@ const About = () => (
             </h1>
 
             {/* CONTENT */}
-            <p className="text-lg text-muted-foreground leading-relaxed mb-4">
+            <p className="text-lg text-muted-foreground text-justify leading-relaxed mb-4">
               VizeEst is the world's first Unified Estimator Support platform built specifically for steel fabricators. It is designed to help estimators work faster, more comfortably, and with greater confidence by taking over repetitive drawing-review effort and bringing everything needed for takeoff review into one connected environment.
             </p>
 
-            <p className="text-lg text-muted-foreground leading-relaxed mb-4">
+            <p className="text-lg text-muted-foreground text-justify leading-relaxed mb-4">
               Instead of forcing estimators to jump between disconnected files, manual markings, and fragmented checks, VizeEst unifies drawings, live 3D, and takeoff data in a single interactive workflow. This makes it easier to review, audit, validate, and finalize takeoffs with better visibility and less back-and-forth.
             </p>
 
-            <p className="text-lg text-muted-foreground leading-relaxed mb-4">
+            <p className="text-lg text-muted-foreground text-justify leading-relaxed mb-4">
               VizeEst is not built to replace estimators. It is built to support them. By reducing monotonous work and improving review clarity, it frees estimators to focus on judgment, exceptions, and bid-critical decisions that truly need human expertise.
             </p>
 
-            <p className="text-lg text-muted-foreground leading-relaxed">
+            <p className="text-lg text-muted-foreground text-justify leading-relaxed">
               For steel fabricators, this means faster bid turnaround, better estimator productivity, improved comfort during long review cycles, and more confidence before finalizing takeoffs.
             </p>
 
@@ -202,48 +204,61 @@ const About = () => (
         </ScrollReveal>
 
         {/* BELOW SECTIONS */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+<div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
 
-          {/* WHO WE ARE */}
-          <ScrollReveal>
-            <div className="max-w-xl">
-              <p className="inline-block px-5 py-2 rounded-full text-xs tracking-widest font-medium border border-[#2c4a57] text-[#9adbea] mb-4">
-                Who We Are
-              </p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4">
-                VizeEst is built by Zenitude.
-              </h2>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                Zenitude stands for peace of mind. That idea sits at the heart of VizeEst. The platform was created to help estimators and estimation support teams work with greater clarity, stronger confidence, and fewer manual errors.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                We believe the future of estimating is not about pushing humans out of the process. 
-              </p>
-            </div>
-          </ScrollReveal>
+  {/* WHO WE ARE */}
+  <ScrollReveal>
+    <div className="bg-[#0b2230] border border-[#1b3440] rounded-2xl p-6 sm:p-8 
+    hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
 
-          {/* WHY WE BUILT IT */}
-          <ScrollReveal delay={100}>
-            <div className="max-w-xl">
-              <p className="inline-block px-5 py-2 rounded-full text-xs tracking-widest font-medium border border-[#2c4a57] text-[#9adbea] mb-4">
-                Why We Built It
-              </p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4">
-                A startup focused on real estimating pain.
-              </h2>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                VizeEst was developed because estimation remains one of the most important and stressful parts of the steel workflow.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                We wanted to build something that feels like an estimator sidekick.
-              </p>
-            </div>
-          </ScrollReveal>
+      <p className="inline-block px-5 py-2 rounded-full text-xs tracking-widest font-medium 
+      border border-[#2c4a57] text-[#9adbea] mb-4">
+        Who We Are
+      </p>
 
-          {/* WHAT WE BELIEVE */}
-         
+      <h2 className="text-2xl sm:text-2xl font-bold text-white mb-4">
+        VizeEst is built by Zenitude.
+      </h2>
 
-        </div>
+      <p className="text-gray-400 leading-relaxed mb-4">
+        Zenitude stands for peace of mind. That idea sits at the heart of VizeEst. The platform was created to help estimators and estimation support teams work with greater clarity, stronger confidence, and fewer manual errors.
+      </p>
+
+      <p className="text-gray-400 leading-relaxed">
+        We believe the future of estimating is not about pushing humans out of the process but to Empower them. 
+      </p>
+
+    </div>
+  </ScrollReveal>
+
+  {/* WHY WE BUILT IT */}
+  <ScrollReveal delay={100}>
+    <div className="bg-[#0b2230] border border-[#1b3440] rounded-2xl p-6 sm:p-8 
+    hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+
+      <p className="inline-block px-5 py-2 rounded-full text-xs tracking-widest font-medium 
+      border border-[#2c4a57] text-[#9adbea] mb-4">
+        Why We Built It
+      </p>
+
+      <h2 className="text-2xl sm:text-2xl font-bold text-white mb-4">
+        A Platform focused on real estimating pain.
+      </h2>
+
+      <p className="text-gray-400 leading-relaxed mb-4">
+        VizeEst was developed because estimation remains one of the most important and stressful parts of the steel workflow.
+      </p>
+
+      <p className="text-gray-400 leading-relaxed">
+       Our goal was to build more than just a tool. We set out to create a reliable estimator sidekick one that reduces complexity, supports decision-making, and brings clarity and confidence to every step of the process.
+      </p>
+
+    </div>
+  </ScrollReveal>
+
+</div>
+
+
  <ScrollReveal delay={200}>
             <div className="max-w-3xl mx-auto text-center">
               <p className="inline-block px-5 py-2 rounded-full text-xs mt-10 tracking-widest font-medium border border-[#2c4a57] text-[#9adbea] mb-4">
@@ -252,8 +267,8 @@ const About = () => (
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4">
                 Empower the estimator. Improve the outcome.
               </h2>
-              <p className="text-muted-foreground leading-relaxed">
-                That belief drives how VizeEst is designed, how it is positioned, and how it should be adopted.
+              <p className="text-muted-foreground text-justify leading-relaxed">
+                That belief drives how VizeEst is designed, how it is positioned, and how it should be adopted.For steel fabricators, this means faster bid turnaround, better estimator productivity, improved comfort during long review cycles, and more confidence before finalizing takeoffs.
               </p>
             </div>
           </ScrollReveal>

@@ -12,12 +12,12 @@ const Blogs = () => (
       <div className="absolute top-1/3 -left-32 w-96 h-96 bg-primary/8 rounded-full blur-[120px] pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <ScrollReveal>
-          <p className="text-sm font-medium text-primary uppercase tracking-widest mb-4">Blog</p>
-          <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6 leading-tight max-w-2xl">
+           <p className="inline-block px-5 py-2 rounded-full text-sm tracking-widest font-medium border border-[#2c4a57]  text-[#9adbea]">Blog</p>
+          <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-6 mt-10 leading-tight max-w-2xl">
             Insights for Steel Estimators
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-            Practical guides, industry analysis, and best practices for modern steel estimation — from takeoff accuracy to visual verification workflows.
+            Practical guides, industry analysis, and best practices for modern steel estimation  from takeoff accuracy to visual verification workflows.
           </p>
         </ScrollReveal>
       </div>

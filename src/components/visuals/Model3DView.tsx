@@ -17,11 +17,11 @@ const Model3DView = ({
       />
 
       {/* OPTIONAL LABEL */}
-      <div className="absolute top-2 right-2 px-2 py-1 rounded bg-secondary/10 border border-secondary/20 backdrop-blur-sm">
+      {/* <div className="absolute top-2 right-2 px-2 py-1 rounded bg-secondary/10 border border-secondary/20 backdrop-blur-sm">
         <span className="text-[10px] font-mono text-secondary">
           3D MODEL
         </span>
-      </div>
+      </div> */}
     </div>
   );
 };
