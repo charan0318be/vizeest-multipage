@@ -39,6 +39,34 @@ const faqs = [
     question: "What is the return on investment for steel fabrication shops?",
     answer: "ROI is driven by three factors: reduced estimating time per bid (enabling more bid pursuits), improved accuracy (reducing change order exposure on won projects), and workforce leverage (enabling junior estimators to be productive faster). Most fabrication shops see measurable impact within the first month of active use, particularly shops bidding 5+ projects per month.",
   },
+  {
+    question: "How accurate is VizeEst’s AI takeoff?",
+    answer: "VizeEst uses AI trained specifically on structural steel drawings to detect members with high accuracy. Every detected element includes a confidence score, and your team reviews and approves before finalizing ensuring full control over every takeoff.",
+  },
+  {
+    question: "What types of drawings does VizeEst support?",
+    answer: "VizeEst currently supports PDF structural drawings — the standard format used in steel fabrication workflows. You can upload single sheets or full multi-page drawing sets at any scale.",
+  },
+  {
+    question: "Can I try VizeEst before purchasing?",
+    answer: "Yes. Every new account gets a free takeoff. Upload a real project drawing and experience how VizeEst improves speed, clarity, and estimating confidence — no credit card required.",
+  },
+  {
+    question: "Is my project data secure with VizeEst?",
+    answer: "Absolutely. All drawings and takeoff data are encrypted both in transit and at rest. Your data is never shared with third parties and remains fully private to your organization.",
+  },
+  {
+    question: "How fast does VizeEst generate a takeoff?",
+    answer: "Most drawings are processed in under a minute. Larger, multi-sheet drawing sets may take a few minutes still significantly faster than manual takeoff workflows.",
+  },
+  {
+    question: "Do I need training to use VizeEst?",
+    answer: "No extensive training is required. VizeEst is designed for estimators. However, our team is available to help you get started and ensure your first takeoff is successful.",
+  },
+  {
+    question: "Can I cancel my VizeEst subscription anytime?",
+    answer: "Yes. All plans are flexible — you can upgrade, downgrade, or cancel anytime without penalties.",
+  },
 ];
 
 const FAQPage = () => (

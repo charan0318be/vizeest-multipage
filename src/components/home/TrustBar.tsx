@@ -1,11 +1,11 @@
 import { ScrollReveal } from "@/components/ScrollReveal";
 
 const badges = [
-  { src: "/src/assets/4c7b9300c5ada59fc85461fc09f30d92.png", alt: "SOC 2" },
-  { src: "/src/assets/vqyjya3xY0hL0MoAg6szHVTNTUG1651468603701_200x200.png", alt: "ISO 27001" },
-  { src: "/src/assets/images.png", alt: "GDPR" },
-  { src: "/src/assets/sfab_logo.png", alt: "Steel Workflow" },
-  { src: "/src/assets/PalmverSteelSuppliesLogo.png", alt: "Fast Bidding" },
+  { src: "/4c7b9300c5ada59fc85461fc09f30d92.png", alt: "SOC 2" },
+  { src: "/vqyjya3xY0hL0MoAg6szHVTNTUG1651468603701_200x200.png", alt: "ISO 27001" },
+  { src: "/images.png", alt: "GDPR" },
+  { src: "/sfab_logo.png", alt: "Steel Workflow" },
+  { src: "/PalmverSteelSuppliesLogo.png", alt: "Fast Bidding" },
 ];
 
 export function TrustBar() {
